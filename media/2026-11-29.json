@@ -11,8 +11,52 @@
     "updated": "2026-11-29T00:34:40-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-005-grokbot-audio.mp3?v=62d0aba43aab"
    }
+  },
+  "a-010-ai-math-milestone": {
+   "audio": {
+    "bytes": 6523483,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-29/a-010-ai-math-milestone-audio.mp3",
+    "duration_s": 815.4,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-010-ai-math-milestone-audio.json?v=648213d5e3c3",
+    "updated": "2026-11-29T00:34:47-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-010-ai-math-milestone-audio.mp3?v=8334ebd88e90"
+   }
+  },
+  "a-020-openrouter-token-prices": {
+   "audio": {
+    "bytes": 6564729,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-29/a-020-openrouter-token-prices-audio.mp3",
+    "duration_s": 820.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-020-openrouter-token-prices-audio.json?v=93784226db61",
+    "updated": "2026-11-29T00:34:47-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-020-openrouter-token-prices-audio.mp3?v=f03f0723cc73"
+   }
+  },
+  "a-030-big-tech-geothermal": {
+   "audio": {
+    "bytes": 5970682,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-29/a-030-big-tech-geothermal-audio.mp3",
+    "duration_s": 746.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-030-big-tech-geothermal-audio.json?v=084ed9266c23",
+    "updated": "2026-11-29T00:34:47-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-030-big-tech-geothermal-audio.mp3?v=a299761701db"
+   }
+  },
+  "a-040-ariane6-p160c": {
+   "audio": {
+    "bytes": 6330856,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-29/a-040-ariane6-p160c-audio.mp3",
+    "duration_s": 791.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-040-ariane6-p160c-audio.json?v=2c1afeb413c9",
+    "updated": "2026-11-29T00:34:47-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-040-ariane6-p160c-audio.mp3?v=e90413ed9716"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-11-29T00:34:40-07:00"
+ "updated": "2026-11-29T00:34:47-07:00"
 }
