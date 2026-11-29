@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-005-grokbot-audio.mp3?v=62d0aba43aab"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 7773946,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-29/a-006-cyber-audio.mp3",
+    "duration_s": 971.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-006-cyber-audio.json?v=714f7eca7e7e",
+    "updated": "2026-11-29T01:55:20-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-29/a-006-cyber-audio.mp3?v=69ef4ad25e59"
+   }
+  },
   "a-010-ai-math-milestone": {
    "audio": {
     "bytes": 6523483,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-11-29T00:34:47-07:00"
+ "updated": "2026-11-29T01:55:20-07:00"
 }
