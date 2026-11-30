@@ -11,8 +11,52 @@
     "updated": "2026-11-30T00:28:14-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-005-grokbot-audio.mp3?v=36bd895e4ecc"
    }
+  },
+  "a-010-anthropic-cryptanalysis": {
+   "audio": {
+    "bytes": 6920142,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-30/a-010-anthropic-cryptanalysis-audio.mp3",
+    "duration_s": 865.0,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-010-anthropic-cryptanalysis-audio.json?v=b16cffa4fcc3",
+    "updated": "2026-11-30T01:53:51-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-010-anthropic-cryptanalysis-audio.mp3?v=1d98035853cd"
+   }
+  },
+  "a-020-google-account-bans": {
+   "audio": {
+    "bytes": 7316226,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-30/a-020-google-account-bans-audio.mp3",
+    "duration_s": 914.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-020-google-account-bans-audio.json?v=a690434f5367",
+    "updated": "2026-11-30T01:53:51-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-020-google-account-bans-audio.mp3?v=4324a663016d"
+   }
+  },
+  "a-030-launch-weekend": {
+   "audio": {
+    "bytes": 7454272,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-30/a-030-launch-weekend-audio.mp3",
+    "duration_s": 931.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-030-launch-weekend-audio.json?v=f5d5739c9115",
+    "updated": "2026-11-30T01:53:51-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-030-launch-weekend-audio.mp3?v=b55b6d68bcff"
+   }
+  },
+  "a-040-llms-design-proteins": {
+   "audio": {
+    "bytes": 6838768,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-11-30/a-040-llms-design-proteins-audio.mp3",
+    "duration_s": 854.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-040-llms-design-proteins-audio.json?v=facb67fad949",
+    "updated": "2026-11-30T01:53:51-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-11-30/a-040-llms-design-proteins-audio.mp3?v=30dd79b4452b"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-11-30T00:28:14-07:00"
+ "updated": "2026-11-30T01:53:51-07:00"
 }
