@@ -11,8 +11,52 @@
     "updated": "2026-12-02T00:34:31-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-005-grokbot-audio.mp3?v=d46059542920"
    }
+  },
+  "a-010-amazon-releases-ergo-a-1-1-trillion-para": {
+   "audio": {
+    "bytes": 7387813,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-02/a-010-amazon-releases-ergo-a-1-1-trillion-para-audio.mp3",
+    "duration_s": 923.4,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-010-amazon-releases-ergo-a-1-1-trillion-para-audio.json?v=1d03a5578b44",
+    "updated": "2026-12-02T04:19:14-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-010-amazon-releases-ergo-a-1-1-trillion-para-audio.mp3?v=445b1bd35a63"
+   }
+  },
+  "a-020-nvidia-at-gtc-washington-a-space-computi": {
+   "audio": {
+    "bytes": 7764928,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-02/a-020-nvidia-at-gtc-washington-a-space-computi-audio.mp3",
+    "duration_s": 970.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-020-nvidia-at-gtc-washington-a-space-computi-audio.json?v=31c64844388f",
+    "updated": "2026-12-02T04:19:14-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-020-nvidia-at-gtc-washington-a-space-computi-audio.mp3?v=baabeee6ddd4"
+   }
+  },
+  "a-030-google-deepmind-releases-cellgemma-an-op": {
+   "audio": {
+    "bytes": 7171051,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-02/a-030-google-deepmind-releases-cellgemma-an-op-audio.mp3",
+    "duration_s": 896.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-030-google-deepmind-releases-cellgemma-an-op-audio.json?v=825954871ba1",
+    "updated": "2026-12-02T04:19:14-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-030-google-deepmind-releases-cellgemma-an-op-audio.mp3?v=3f91c714b585"
+   }
+  },
+  "a-040-openai-launches-gpt-6-2-cyber-as-the-uk": {
+   "audio": {
+    "bytes": 7711162,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-02/a-040-openai-launches-gpt-6-2-cyber-as-the-uk-audio.mp3",
+    "duration_s": 963.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-040-openai-launches-gpt-6-2-cyber-as-the-uk-audio.json?v=c201421dea74",
+    "updated": "2026-12-02T04:19:14-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-040-openai-launches-gpt-6-2-cyber-as-the-uk-audio.mp3?v=d6b54543a8a2"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-02T00:34:31-07:00"
+ "updated": "2026-12-02T04:19:14-07:00"
 }
