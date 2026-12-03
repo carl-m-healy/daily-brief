@@ -11,8 +11,52 @@
     "updated": "2026-12-03T00:38:49-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-005-grokbot-audio.mp3?v=2ad388f07e9e"
    }
+  },
+  "a-010-pqc-joint-statement-ai-cryptanalysis": {
+   "audio": {
+    "bytes": 7918340,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-03/a-010-pqc-joint-statement-ai-cryptanalysis-audio.mp3",
+    "duration_s": 989.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-010-pqc-joint-statement-ai-cryptanalysis-audio.json?v=e3964c26573b",
+    "updated": "2026-12-03T00:43:44-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-010-pqc-joint-statement-ai-cryptanalysis-audio.mp3?v=3974a8114288"
+   }
+  },
+  "a-020-gemini-4-live-and-live-translate": {
+   "audio": {
+    "bytes": 7438884,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-03/a-020-gemini-4-live-and-live-translate-audio.mp3",
+    "duration_s": 929.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-020-gemini-4-live-and-live-translate-audio.json?v=473e91792c99",
+    "updated": "2026-12-03T00:43:44-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-020-gemini-4-live-and-live-translate-audio.mp3?v=7da12718d471"
+   }
+  },
+  "a-030-discoloop-1-2b-seed-jeff-dean": {
+   "audio": {
+    "bytes": 6743848,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-03/a-030-discoloop-1-2b-seed-jeff-dean-audio.mp3",
+    "duration_s": 842.9,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-030-discoloop-1-2b-seed-jeff-dean-audio.json?v=c68c0d1004e8",
+    "updated": "2026-12-03T00:43:44-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-030-discoloop-1-2b-seed-jeff-dean-audio.mp3?v=3f3f7f052a15"
+   }
+  },
+  "a-040-congress-passes-energy-permitting-reform": {
+   "audio": {
+    "bytes": 7674885,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-03/a-040-congress-passes-energy-permitting-reform-audio.mp3",
+    "duration_s": 959.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-040-congress-passes-energy-permitting-reform-audio.json?v=96408e45f788",
+    "updated": "2026-12-03T00:43:44-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-040-congress-passes-energy-permitting-reform-audio.mp3?v=2248753cb2b7"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-03T00:38:49-07:00"
+ "updated": "2026-12-03T00:43:44-07:00"
 }
