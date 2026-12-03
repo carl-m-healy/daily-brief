@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-005-grokbot-audio.mp3?v=2ad388f07e9e"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 8006668,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-03/a-006-cyber-audio.mp3",
+    "duration_s": 1000.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-006-cyber-audio.json?v=f92308e4efd3",
+    "updated": "2026-12-03T01:53:16-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-03/a-006-cyber-audio.mp3?v=20bd8d015e11"
+   }
+  },
   "a-010-pqc-joint-statement-ai-cryptanalysis": {
    "audio": {
     "bytes": 7918340,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-03T00:43:44-07:00"
+ "updated": "2026-12-03T01:53:16-07:00"
 }
