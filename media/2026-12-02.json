@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-005-grokbot-audio.mp3?v=d46059542920"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 8545381,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-02/a-006-cyber-audio.mp3",
+    "duration_s": 1068.1,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-006-cyber-audio.json?v=106cfb9dee53",
+    "updated": "2026-12-03T00:09:46-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-02/a-006-cyber-audio.mp3?v=a62476a0db39"
+   }
+  },
   "a-010-amazon-releases-ergo-a-1-1-trillion-para": {
    "audio": {
     "bytes": 7387813,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-02T04:19:14-07:00"
+ "updated": "2026-12-03T00:09:46-07:00"
 }
