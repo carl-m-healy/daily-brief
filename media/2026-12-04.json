@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-005-grokbot-audio.mp3?v=36a8d0c5ff59"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 8012805,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-04/a-006-cyber-audio.mp3",
+    "duration_s": 1001.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-006-cyber-audio.json?v=91a9429f091e",
+    "updated": "2026-12-04T01:56:56-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-006-cyber-audio.mp3?v=c5f7c5ff6480"
+   }
+  },
   "a-010-tesla-shareholder-meeting-2026": {
    "audio": {
     "bytes": 6949125,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-04T01:51:45-07:00"
+ "updated": "2026-12-04T01:56:56-07:00"
 }
