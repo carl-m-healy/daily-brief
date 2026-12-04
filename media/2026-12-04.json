@@ -11,8 +11,52 @@
     "updated": "2026-12-04T00:35:25-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-005-grokbot-audio.mp3?v=36a8d0c5ff59"
    }
+  },
+  "a-010-tesla-shareholder-meeting-2026": {
+   "audio": {
+    "bytes": 6949125,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-04/a-010-tesla-shareholder-meeting-2026-audio.mp3",
+    "duration_s": 868.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-010-tesla-shareholder-meeting-2026-audio.json?v=9a102d7728bd",
+    "updated": "2026-12-04T01:51:45-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-010-tesla-shareholder-meeting-2026-audio.mp3?v=f4eeda2e0483"
+   }
+  },
+  "a-020-minimax-m4-qwen4-open-models": {
+   "audio": {
+    "bytes": 7197199,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-04/a-020-minimax-m4-qwen4-open-models-audio.mp3",
+    "duration_s": 899.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-020-minimax-m4-qwen4-open-models-audio.json?v=2b1a1ff6ef9c",
+    "updated": "2026-12-04T01:51:45-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-020-minimax-m4-qwen4-open-models-audio.mp3?v=1cb89c7f2fa2"
+   }
+  },
+  "a-030-deepmind-gemini4-lean-number-theory": {
+   "audio": {
+    "bytes": 6898710,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-04/a-030-deepmind-gemini4-lean-number-theory-audio.mp3",
+    "duration_s": 862.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-030-deepmind-gemini4-lean-number-theory-audio.json?v=38296b7d4149",
+    "updated": "2026-12-04T01:51:45-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-030-deepmind-gemini4-lean-number-theory-audio.mp3?v=11e6b2a3be1f"
+   }
+  },
+  "a-040-permitting-reform-baaja-signed": {
+   "audio": {
+    "bytes": 7375357,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-04/a-040-permitting-reform-baaja-signed-audio.mp3",
+    "duration_s": 921.9,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-040-permitting-reform-baaja-signed-audio.json?v=88a33ab2afbf",
+    "updated": "2026-12-04T01:51:45-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-04/a-040-permitting-reform-baaja-signed-audio.mp3?v=5d9519d9a2c9"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-04T00:35:25-07:00"
+ "updated": "2026-12-04T01:51:45-07:00"
 }
