@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-05/a-005-grokbot-audio.mp3?v=755f6dda7ab9"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 8309793,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-05/a-006-cyber-audio.mp3",
+    "duration_s": 1038.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-05/a-006-cyber-audio.json?v=412b30b7af25",
+    "updated": "2026-12-05T02:00:03-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-05/a-006-cyber-audio.mp3?v=7263b85a462b"
+   }
+  },
   "a-010-anthropic-openai-pretraining-loss-curves": {
    "audio": {
     "bytes": 7258994,
@@ -69,5 +80,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-05T01:47:32-07:00"
+ "updated": "2026-12-05T02:00:03-07:00"
 }
