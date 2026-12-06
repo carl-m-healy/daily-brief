@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-005-grokbot-audio.mp3?v=e4fd0f24dd96"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 8294836,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-06/a-006-cyber-audio.mp3",
+    "duration_s": 1036.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-006-cyber-audio.json?v=9eb5b79732a6",
+    "updated": "2026-12-06T01:57:18-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-006-cyber-audio.mp3?v=3db50b1e5212"
+   }
+  },
   "a-010-anthropic-openai-joint-crypto-statement": {
    "audio": {
     "bytes": 6720803,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-06T01:50:40-07:00"
+ "updated": "2026-12-06T01:57:18-07:00"
 }
