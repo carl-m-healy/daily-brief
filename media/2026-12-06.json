@@ -11,8 +11,52 @@
     "updated": "2026-12-06T00:30:01-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-005-grokbot-audio.mp3?v=e4fd0f24dd96"
    }
+  },
+  "a-010-anthropic-openai-joint-crypto-statement": {
+   "audio": {
+    "bytes": 6720803,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-06/a-010-anthropic-openai-joint-crypto-statement-audio.mp3",
+    "duration_s": 840.0,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-010-anthropic-openai-joint-crypto-statement-audio.json?v=15135238d4df",
+    "updated": "2026-12-06T01:50:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-010-anthropic-openai-joint-crypto-statement-audio.mp3?v=da93b5d9aa13"
+   }
+  },
+  "a-020-tianwen2-kamooalewa-samples": {
+   "audio": {
+    "bytes": 6299374,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-06/a-020-tianwen2-kamooalewa-samples-audio.mp3",
+    "duration_s": 787.4,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-020-tianwen2-kamooalewa-samples-audio.json?v=efd1c7c1609a",
+    "updated": "2026-12-06T01:50:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-020-tianwen2-kamooalewa-samples-audio.mp3?v=a7bf2df755ee"
+   }
+  },
+  "a-030-ai-math-poincare-4d-claim": {
+   "audio": {
+    "bytes": 6965936,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-06/a-030-ai-math-poincare-4d-claim-audio.mp3",
+    "duration_s": 870.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-030-ai-math-poincare-4d-claim-audio.json?v=a31d155f909e",
+    "updated": "2026-12-06T01:50:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-030-ai-math-poincare-4d-claim-audio.mp3?v=93d5f27b5ccc"
+   }
+  },
+  "a-040-starship-ship43-static-fire-booster-florida": {
+   "audio": {
+    "bytes": 5450741,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-06/a-040-starship-ship43-static-fire-booster-florida-audio.mp3",
+    "duration_s": 681.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-040-starship-ship43-static-fire-booster-florida-audio.json?v=8db3ccf3e8c9",
+    "updated": "2026-12-06T01:50:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-06/a-040-starship-ship43-static-fire-booster-florida-audio.mp3?v=02555397863d"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-06T00:30:01-07:00"
+ "updated": "2026-12-06T01:50:40-07:00"
 }
