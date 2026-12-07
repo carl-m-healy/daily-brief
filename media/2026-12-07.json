@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-07",
+ "items": {
+  "a-010-nsa-ai-crypto-freeze": {
+   "audio": {
+    "bytes": 7563852,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-07/a-010-nsa-ai-crypto-freeze-audio.mp3",
+    "duration_s": 945.4,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-010-nsa-ai-crypto-freeze-audio.json?v=af2f549fdc01",
+    "updated": "2026-12-07T00:34:01-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-010-nsa-ai-crypto-freeze-audio.mp3?v=8b3acabfea4a"
+   }
+  },
+  "a-020-starship-booster24-florida": {
+   "audio": {
+    "bytes": 6900542,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-07/a-020-starship-booster24-florida-audio.mp3",
+    "duration_s": 862.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-020-starship-booster24-florida-audio.json?v=84412d88a0e7",
+    "updated": "2026-12-07T00:34:01-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-020-starship-booster24-florida-audio.mp3?v=1b5cd7a672f6"
+   }
+  },
+  "a-030-tpuv7-ai-chip-economics": {
+   "audio": {
+    "bytes": 7307150,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-07/a-030-tpuv7-ai-chip-economics-audio.mp3",
+    "duration_s": 913.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-030-tpuv7-ai-chip-economics-audio.json?v=3154e66da023",
+    "updated": "2026-12-07T00:34:01-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-030-tpuv7-ai-chip-economics-audio.mp3?v=f93efe3cd8a5"
+   }
+  },
+  "a-040-minimax-mflashkv": {
+   "audio": {
+    "bytes": 8166550,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-07/a-040-minimax-mflashkv-audio.mp3",
+    "duration_s": 1020.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-040-minimax-mflashkv-audio.json?v=77d49c2320c4",
+    "updated": "2026-12-07T00:34:01-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-040-minimax-mflashkv-audio.mp3?v=d3cd851a2867"
+   }
+  }
+ },
+ "schema": "daily-brief-media/1",
+ "updated": "2026-12-07T00:34:01-07:00"
+}
