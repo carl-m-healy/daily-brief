@@ -1,6 +1,17 @@
 {
  "date": "2026-12-07",
  "items": {
+  "a-005-grokbot": {
+   "audio": {
+    "bytes": 7189848,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-07/a-005-grokbot-audio.mp3",
+    "duration_s": 898.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-005-grokbot-audio.json?v=cf73d2b3f8a2",
+    "updated": "2026-12-07T00:37:50-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-07/a-005-grokbot-audio.mp3?v=d12c4921420c"
+   }
+  },
   "a-010-nsa-ai-crypto-freeze": {
    "audio": {
     "bytes": 7563852,
@@ -47,5 +58,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-07T00:34:01-07:00"
+ "updated": "2026-12-07T00:37:50-07:00"
 }
