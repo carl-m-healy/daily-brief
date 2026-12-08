@@ -11,8 +11,52 @@
     "updated": "2026-12-08T00:27:46-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-005-grokbot-audio.mp3?v=3c09c0ca66da"
    }
+  },
+  "a-010-roman-first-images": {
+   "audio": {
+    "bytes": 7246660,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-08/a-010-roman-first-images-audio.mp3",
+    "duration_s": 905.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-010-roman-first-images-audio.json?v=0cb328a3fb86",
+    "updated": "2026-12-08T01:53:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-010-roman-first-images-audio.mp3?v=0ccdbe32221d"
+   }
+  },
+  "a-020-openai-smooth-poincare": {
+   "audio": {
+    "bytes": 6651176,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-08/a-020-openai-smooth-poincare-audio.mp3",
+    "duration_s": 831.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-020-openai-smooth-poincare-audio.json?v=8aa44803cb60",
+    "updated": "2026-12-08T01:53:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-020-openai-smooth-poincare-audio.mp3?v=c66e01f1d882"
+   }
+  },
+  "a-030-ai-slowdown-push": {
+   "audio": {
+    "bytes": 6825854,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-08/a-030-ai-slowdown-push-audio.mp3",
+    "duration_s": 853.2,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-030-ai-slowdown-push-audio.json?v=273f6c580412",
+    "updated": "2026-12-08T01:53:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-030-ai-slowdown-push-audio.mp3?v=b5c425053689"
+   }
+  },
+  "a-040-open-weights-share-safety": {
+   "audio": {
+    "bytes": 7338654,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-08/a-040-open-weights-share-safety-audio.mp3",
+    "duration_s": 917.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-040-open-weights-share-safety-audio.json?v=f687dc604540",
+    "updated": "2026-12-08T01:53:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-040-open-weights-share-safety-audio.mp3?v=2bb1e2554ddf"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-08T00:27:46-07:00"
+ "updated": "2026-12-08T01:53:12-07:00"
 }
