@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-005-grokbot-audio.mp3?v=3c09c0ca66da"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 7736513,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-08/a-006-cyber-audio.mp3",
+    "duration_s": 967.0,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-006-cyber-audio.json?v=769598a43209",
+    "updated": "2026-12-08T01:58:02-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-08/a-006-cyber-audio.mp3?v=a7b86d0ccd68"
+   }
+  },
   "a-010-roman-first-images": {
    "audio": {
     "bytes": 7246660,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-08T01:53:12-07:00"
+ "updated": "2026-12-08T01:58:02-07:00"
 }
