@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-005-grokbot-audio.mp3?v=5e0e5a637e46"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 9480419,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-09/a-006-cyber-audio.mp3",
+    "duration_s": 1185.0,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-006-cyber-audio.json?v=5555875865b8",
+    "updated": "2026-12-09T04:34:35-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-006-cyber-audio.mp3?v=b2a2db987471"
+   }
+  },
   "a-010-alpoge-claude-number-theory": {
    "audio": {
     "bytes": 7250676,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-09T04:26:50-07:00"
+ "updated": "2026-12-09T04:34:35-07:00"
 }
