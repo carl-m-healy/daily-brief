@@ -11,8 +11,52 @@
     "updated": "2026-12-09T00:29:45-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-005-grokbot-audio.mp3?v=5e0e5a637e46"
    }
+  },
+  "a-010-alpoge-claude-number-theory": {
+   "audio": {
+    "bytes": 7250676,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-09/a-010-alpoge-claude-number-theory-audio.mp3",
+    "duration_s": 906.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-010-alpoge-claude-number-theory-audio.json?v=09525ff21d19",
+    "updated": "2026-12-09T04:26:50-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-010-alpoge-claude-number-theory-audio.mp3?v=c589c97b8169"
+   }
+  },
+  "a-020-ai-cryptography-alarm": {
+   "audio": {
+    "bytes": 7391070,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-09/a-020-ai-cryptography-alarm-audio.mp3",
+    "duration_s": 923.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-020-ai-cryptography-alarm-audio.json?v=64709ab9f3fd",
+    "updated": "2026-12-09T04:26:50-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-020-ai-cryptography-alarm-audio.mp3?v=b06f8801a5aa"
+   }
+  },
+  "a-030-nano-banana-3": {
+   "audio": {
+    "bytes": 7228059,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-09/a-030-nano-banana-3-audio.mp3",
+    "duration_s": 903.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-030-nano-banana-3-audio.json?v=96cb4fded74f",
+    "updated": "2026-12-09T04:26:50-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-030-nano-banana-3-audio.mp3?v=8064d1d8dd9c"
+   }
+  },
+  "a-040-claude-outer-solar-system": {
+   "audio": {
+    "bytes": 6493452,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-09/a-040-claude-outer-solar-system-audio.mp3",
+    "duration_s": 811.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-040-claude-outer-solar-system-audio.json?v=0f1f4fba9a8b",
+    "updated": "2026-12-09T04:26:50-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-09/a-040-claude-outer-solar-system-audio.mp3?v=b2ebd8a8eb94"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-09T00:29:45-07:00"
+ "updated": "2026-12-09T04:26:50-07:00"
 }
