@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-005-grokbot-audio.mp3?v=8d0a8545684a"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 9641142,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-10/a-006-cyber-audio.mp3",
+    "duration_s": 1205.1,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-006-cyber-audio.json?v=48e0c75ff5d9",
+    "updated": "2026-12-10T01:58:32-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-006-cyber-audio.mp3?v=9d469963a523"
+   }
+  },
   "a-010-chatgpt-energy-water": {
    "audio": {
     "bytes": 7225163,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-10T00:41:23-07:00"
+ "updated": "2026-12-10T01:58:32-07:00"
 }
