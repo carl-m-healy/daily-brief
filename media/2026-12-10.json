@@ -11,8 +11,52 @@
     "updated": "2026-12-10T00:35:38-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-005-grokbot-audio.mp3?v=8d0a8545684a"
    }
+  },
+  "a-010-chatgpt-energy-water": {
+   "audio": {
+    "bytes": 7225163,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-10/a-010-chatgpt-energy-water-audio.mp3",
+    "duration_s": 903.1,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-010-chatgpt-energy-water-audio.json?v=debf1b0f7007",
+    "updated": "2026-12-10T00:41:22-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-010-chatgpt-energy-water-audio.mp3?v=193b87e51377"
+   }
+  },
+  "a-020-google-ultra-third-party-agents": {
+   "audio": {
+    "bytes": 6733496,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-10/a-020-google-ultra-third-party-agents-audio.mp3",
+    "duration_s": 841.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-020-google-ultra-third-party-agents-audio.json?v=ff8d386ddf87",
+    "updated": "2026-12-10T00:41:22-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-020-google-ultra-third-party-agents-audio.mp3?v=99595f9d3c03"
+   }
+  },
+  "a-030-florida-pads-artemis-stoke-blue": {
+   "audio": {
+    "bytes": 6437267,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-10/a-030-florida-pads-artemis-stoke-blue-audio.mp3",
+    "duration_s": 804.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-030-florida-pads-artemis-stoke-blue-audio.json?v=ade6b30b02c4",
+    "updated": "2026-12-10T00:41:23-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-030-florida-pads-artemis-stoke-blue-audio.mp3?v=57766577b4d9"
+   }
+  },
+  "a-040-anthropic-pretraining-misalignment": {
+   "audio": {
+    "bytes": 7143963,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-10/a-040-anthropic-pretraining-misalignment-audio.mp3",
+    "duration_s": 892.9,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-040-anthropic-pretraining-misalignment-audio.json?v=f63dbdf06a90",
+    "updated": "2026-12-10T00:41:23-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-10/a-040-anthropic-pretraining-misalignment-audio.mp3?v=8eb487b2668d"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-10T00:35:38-07:00"
+ "updated": "2026-12-10T00:41:23-07:00"
 }
