@@ -11,8 +11,52 @@
     "updated": "2026-12-11T00:36:22-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-005-grokbot-audio.mp3?v=02d547814c8b"
    }
+  },
+  "a-010-anthropic-risk-report-model7": {
+   "audio": {
+    "bytes": 7358833,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-11/a-010-anthropic-risk-report-model7-audio.mp3",
+    "duration_s": 919.8,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-010-anthropic-risk-report-model7-audio.json?v=d098fccafc04",
+    "updated": "2026-12-11T01:43:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-010-anthropic-risk-report-model7-audio.mp3?v=f0bdf0434c47"
+   }
+  },
+  "a-020-gpt62-astra-cryoem": {
+   "audio": {
+    "bytes": 7833044,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-11/a-020-gpt62-astra-cryoem-audio.mp3",
+    "duration_s": 979.1,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-020-gpt62-astra-cryoem-audio.json?v=c53ac8365de5",
+    "updated": "2026-12-11T01:43:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-020-gpt62-astra-cryoem-audio.mp3?v=597b0f033f56"
+   }
+  },
+  "a-030-alphafold-kinome": {
+   "audio": {
+    "bytes": 7329424,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-11/a-030-alphafold-kinome-audio.mp3",
+    "duration_s": 916.1,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-030-alphafold-kinome-audio.json?v=3201b4bb9eb8",
+    "updated": "2026-12-11T01:43:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-030-alphafold-kinome-audio.mp3?v=5284380cdc74"
+   }
+  },
+  "a-040-claude-duet-chatgpt-dot": {
+   "audio": {
+    "bytes": 6309735,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-11/a-040-claude-duet-chatgpt-dot-audio.mp3",
+    "duration_s": 788.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-040-claude-duet-chatgpt-dot-audio.json?v=60c6a86fe5bf",
+    "updated": "2026-12-11T01:43:40-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-11/a-040-claude-duet-chatgpt-dot-audio.mp3?v=3a1ad5d9d8f9"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-11T00:36:22-07:00"
+ "updated": "2026-12-11T01:43:40-07:00"
 }
