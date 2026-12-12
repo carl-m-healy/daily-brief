@@ -11,8 +11,52 @@
     "updated": "2026-12-12T00:37:11-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-005-grokbot-audio.mp3?v=4113f6d3191e"
    }
+  },
+  "a-010-astra-music-visuals": {
+   "audio": {
+    "bytes": 6632325,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-12/a-010-astra-music-visuals-audio.mp3",
+    "duration_s": 829.0,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-010-astra-music-visuals-audio.json?v=d9cc75907a74",
+    "updated": "2026-12-12T00:43:00-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-010-astra-music-visuals-audio.mp3?v=fb37c7470ea8"
+   }
+  },
+  "a-020-gpt63-astra-launch": {
+   "audio": {
+    "bytes": 7107721,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-12/a-020-gpt63-astra-launch-audio.mp3",
+    "duration_s": 888.4,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-020-gpt63-astra-launch-audio.json?v=ad4d145ea78f",
+    "updated": "2026-12-12T00:43:00-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-020-gpt63-astra-launch-audio.mp3?v=e1b91b173500"
+   }
+  },
+  "a-030-booster23-static-fire": {
+   "audio": {
+    "bytes": 6388470,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-12/a-030-booster23-static-fire-audio.mp3",
+    "duration_s": 798.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-030-booster23-static-fire-audio.json?v=9eaf1cdd57f1",
+    "updated": "2026-12-12T00:43:00-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-030-booster23-static-fire-audio.mp3?v=cc44df76dcd6"
+   }
+  },
+  "a-040-deepmind-canos-grid": {
+   "audio": {
+    "bytes": 6554526,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-12/a-040-deepmind-canos-grid-audio.mp3",
+    "duration_s": 819.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-040-deepmind-canos-grid-audio.json?v=7d0008188649",
+    "updated": "2026-12-12T00:43:00-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-040-deepmind-canos-grid-audio.mp3?v=1164031b8ee9"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-12T00:37:11-07:00"
+ "updated": "2026-12-12T00:43:00-07:00"
 }
