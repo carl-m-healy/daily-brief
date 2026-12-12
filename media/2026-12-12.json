@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-005-grokbot-audio.mp3?v=4113f6d3191e"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 8908666,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-12/a-006-cyber-audio.mp3",
+    "duration_s": 1113.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-006-cyber-audio.json?v=0b10fbb03554",
+    "updated": "2026-12-12T02:02:47-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-12/a-006-cyber-audio.mp3?v=0827c6cb81e7"
+   }
+  },
   "a-010-astra-music-visuals": {
    "audio": {
     "bytes": 6632325,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-12T00:43:00-07:00"
+ "updated": "2026-12-12T02:02:47-07:00"
 }
