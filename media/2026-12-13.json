@@ -11,8 +11,52 @@
     "updated": "2026-12-13T00:29:16-07:00",
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-005-grokbot-audio.mp3?v=6cffee8b4815"
    }
+  },
+  "a-010-booster24-florida": {
+   "audio": {
+    "bytes": 6162475,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-13/a-010-booster24-florida-audio.mp3",
+    "duration_s": 770.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-010-booster24-florida-audio.json?v=eddd9b69359a",
+    "updated": "2026-12-13T01:43:28-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-010-booster24-florida-audio.mp3?v=925e54f66542"
+   }
+  },
+  "a-020-ai-math-wave": {
+   "audio": {
+    "bytes": 7208921,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-13/a-020-ai-math-wave-audio.mp3",
+    "duration_s": 901.1,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-020-ai-math-wave-audio.json?v=17ef3b713fd7",
+    "updated": "2026-12-13T01:43:28-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-020-ai-math-wave-audio.mp3?v=f9f83b834077"
+   }
+  },
+  "a-030-open-weights-policy": {
+   "audio": {
+    "bytes": 7121714,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-13/a-030-open-weights-policy-audio.mp3",
+    "duration_s": 890.2,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-030-open-weights-policy-audio.json?v=5a7ca6a09b2e",
+    "updated": "2026-12-13T01:43:28-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-030-open-weights-policy-audio.mp3?v=68e3be64e104"
+   }
+  },
+  "a-040-ash-sickle-myeloma-melanoma": {
+   "audio": {
+    "bytes": 7117115,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-13/a-040-ash-sickle-myeloma-melanoma-audio.mp3",
+    "duration_s": 889.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-040-ash-sickle-myeloma-melanoma-audio.json?v=deeccb200d26",
+    "updated": "2026-12-13T01:43:28-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-040-ash-sickle-myeloma-melanoma-audio.mp3?v=0c32f0bd16b3"
+   }
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-13T00:29:16-07:00"
+ "updated": "2026-12-13T01:43:28-07:00"
 }
