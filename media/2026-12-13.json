@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-005-grokbot-audio.mp3?v=6cffee8b4815"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 7529337,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-13/a-006-cyber-audio.mp3",
+    "duration_s": 941.1,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-006-cyber-audio.json?v=9e282004767c",
+    "updated": "2026-12-13T01:54:20-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-13/a-006-cyber-audio.mp3?v=31097209f54d"
+   }
+  },
   "a-010-booster24-florida": {
    "audio": {
     "bytes": 6162475,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-13T01:43:28-07:00"
+ "updated": "2026-12-13T01:54:20-07:00"
 }
