@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-15",
+ "items": {
+  "a-010-skydive": {
+   "audio": {
+    "bytes": 6893979,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-15/a-010-skydive-audio.mp3",
+    "duration_s": 861.7,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-010-skydive-audio.json?v=204873cc1fc9",
+    "updated": "2026-12-15T04:29:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-010-skydive-audio.mp3?v=83fe1e7350e2"
+   }
+  },
+  "a-020-deepseek-v41-flash": {
+   "audio": {
+    "bytes": 7234988,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-15/a-020-deepseek-v41-flash-audio.mp3",
+    "duration_s": 904.3,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-020-deepseek-v41-flash-audio.json?v=f6f996787ae9",
+    "updated": "2026-12-15T04:29:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-020-deepseek-v41-flash-audio.mp3?v=b5cfdb712b36"
+   }
+  },
+  "a-030-gemini-agent-chatgpt-merge": {
+   "audio": {
+    "bytes": 5956273,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-15/a-030-gemini-agent-chatgpt-merge-audio.mp3",
+    "duration_s": 744.5,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-030-gemini-agent-chatgpt-merge-audio.json?v=9c23309b1755",
+    "updated": "2026-12-15T04:29:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-030-gemini-agent-chatgpt-merge-audio.mp3?v=c486da2ed84b"
+   }
+  },
+  "a-040-kodiak-i45-driverless": {
+   "audio": {
+    "bytes": 6627666,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-15/a-040-kodiak-i45-driverless-audio.mp3",
+    "duration_s": 828.4,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-040-kodiak-i45-driverless-audio.json?v=b9ad67f5cebc",
+    "updated": "2026-12-15T04:29:12-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-040-kodiak-i45-driverless-audio.mp3?v=bac519617e0e"
+   }
+  }
+ },
+ "schema": "daily-brief-media/1",
+ "updated": "2026-12-15T04:29:12-07:00"
+}
