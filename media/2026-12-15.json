@@ -1,6 +1,17 @@
 {
  "date": "2026-12-15",
  "items": {
+  "a-005-grokbot": {
+   "audio": {
+    "bytes": 5456111,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-15/a-005-grokbot-audio.mp3",
+    "duration_s": 682.0,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-005-grokbot-audio.json?v=65e02ce52265",
+    "updated": "2026-12-15T04:29:19-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-005-grokbot-audio.mp3?v=9f853cc7c38b"
+   }
+  },
   "a-010-skydive": {
    "audio": {
     "bytes": 6893979,
@@ -47,5 +58,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-15T04:29:12-07:00"
+ "updated": "2026-12-15T04:29:19-07:00"
 }
