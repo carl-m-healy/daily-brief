@@ -12,6 +12,17 @@
     "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-005-grokbot-audio.mp3?v=9f853cc7c38b"
    }
   },
+  "a-006-cyber": {
+   "audio": {
+    "bytes": 8413092,
+    "download_url": "https://github.com/carl-m-healy/daily-brief/releases/download/media-2026-12-15/a-006-cyber-audio.mp3",
+    "duration_s": 1051.6,
+    "state": "ready",
+    "timing": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-006-cyber-audio.json?v=088f15b18f8c",
+    "updated": "2026-12-15T04:29:23-07:00",
+    "url": "https://carl-m-healy.github.io/daily-brief-media/2026-12-15/a-006-cyber-audio.mp3?v=4464ceb519a3"
+   }
+  },
   "a-010-skydive": {
    "audio": {
     "bytes": 6893979,
@@ -58,5 +69,5 @@
   }
  },
  "schema": "daily-brief-media/1",
- "updated": "2026-12-15T04:29:19-07:00"
+ "updated": "2026-12-15T04:29:23-07:00"
 }
